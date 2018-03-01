@@ -10,7 +10,7 @@
 - [Preprocessing & Data]()
   * [Data]()
   * [Pre-Processing]()
-  * [Output]()
+  * [Output](https://github.com/dsp-uga/Elders/wiki/Json-Example)
 - [Possible Models]()
    1. [U-Net]()
    2. [3DCNN]()
