@@ -15,6 +15,5 @@
 - [Theory]()
      * [Neural Networks]()
      * [Convolutional  Neural Network]()
-
 - [Drawbacks]()
 - [Optimization]()
