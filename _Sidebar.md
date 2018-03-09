@@ -4,7 +4,6 @@
   * [Google Cloud Platform](https://cloud.google.com/)
   * [Keras]()
   * [Tesnorflow]()
-- [Hierarchy of Categories]()
 - [Image Processing](https://en.wikipedia.org/wiki/Digital_image_processing)
 - [Time Series](https://en.wikipedia.org/wiki/Time_series)
 - [Preprocessing & Data]()
