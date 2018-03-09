@@ -13,7 +13,7 @@
   * [Output](https://github.com/dsp-uga/Elders/wiki/Json-Example)
 - [Possible Models]()
    1. [U-Net](https://github.com/dsp-uga/Elders/wiki/Unet-Implimentation)
-   2. [2DCNN](https://github.com/dsp-uga/Elders/wiki/3D-CNN-Implimentation)
+   2. [2DCNN](https://github.com/dsp-uga/Elders/wiki/2D-CNN-Implimentation)
    3. [NMF](https://github.com/dsp-uga/Elders/wiki/NMF-Implimentation)
 - [Theory]()
      * [Neural Networks](https://github.com/dsp-uga/Elders/wiki/Neural-Networks)
